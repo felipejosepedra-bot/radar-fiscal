@@ -1,6 +1,85 @@
 {
   "atualizacoes": [
     {
+      "id": "2026-12-02-ibs-cbs-base-icms-27-ufs",
+      "titulo": "IBS e CBS na base do ICMS em 2027 — levantamento das 27 UFs",
+      "resumo": "AL, DF, ES, MG, PE, PR, RS e SP têm manifestações favoráveis. SC indica tendência com ressalva. Em BA e PI há simulações didáticas. Consulte a tabela completa por UF nas fontes.",
+      "publicacao": "2026-12-02",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "AC",
+        "AL",
+        "AP",
+        "AM",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MT",
+        "MS",
+        "MG",
+        "PA",
+        "PB",
+        "PR",
+        "PE",
+        "PI",
+        "RJ",
+        "RN",
+        "RS",
+        "RO",
+        "RR",
+        "SC",
+        "SP",
+        "SE",
+        "TO"
+      ],
+      "tema": [
+        "ICMS",
+        "IBS",
+        "CBS",
+        "Base de cálculo"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Med Fest"
+      ],
+      "tipo": "Levantamento nacional por UF",
+      "norma": "LC 87/1996, art. 13, e LC 214/2025, arts. 12 e 348. Atos estaduais discriminados no levantamento.",
+      "antes": "As orientações sobre o ano-teste de 2026 afastam o destaque meramente informativo nas hipóteses documentadas.",
+      "depois": "Os fiscos favoráveis consideram o IBS e a CBS efetivamente exigíveis no valor da operação. Observar o alcance de cada ato. No RS há orientação expressa para importação.",
+      "providencias": "Conferir as regras por estabelecimento e operação. Homologar NF-e e CT-e. Avaliar separadamente ST, DIFAL, reduções e benefícios.",
+      "fontes": [
+        {
+          "titulo": "Levantamento completo — 27 UFs, documentos e exemplos",
+          "url": "https://github.com/felipejosepedra-bot/radar-fiscal/blob/main/relatorios/2026-12-02-ibs-cbs-base-icms.md"
+        },
+        {
+          "titulo": "SEFAZ/PE — RC DLO 10/2026",
+          "url": "https://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Resolu%C3%A7%C3%B5es%20de%20Consulta/2026/RC010_2026.pdf#page=2"
+        },
+        {
+          "titulo": "SEFA/PR — regime normal e cálculo por dentro",
+          "url": "https://atendimento.fazenda.pr.gov.br/sacsefa/portal/assuntosReferente/56"
+        },
+        {
+          "titulo": "ALESC — resposta da Fazenda catarinense",
+          "url": "https://portalelegis.alesc.sc.gov.br/documentos/4jbbg/download"
+        }
+      ],
+      "observacoes": "Data de publicação do levantamento. A lista de UFs representa cobertura da pesquisa. A ausência de ato localizado não autoriza exclusão.",
+      "radares": [
+        "Fiscal Estadual",
+        "Reforma Tributária"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
       "id": "2026-nfse-calculadora-tributos-2026-11-27",
       "titulo": "NFS-e atualiza Calculadora de Tributos no ambiente de produção restrita",
       "resumo": "O Portal Nacional da NFS-e disponibilizou nova versão da Calculadora de Tributos com tabela cIndOp v1.03.00 e parâmetros antecipados da CBS para testes.",
