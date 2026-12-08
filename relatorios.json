@@ -19,6 +19,28 @@
   },
   "relatorios": [
     {
+      "id": "radar-fiscal-estadual-2026-12-08-teste",
+      "radar": "Radar Fiscal Estadual",
+      "data": "2026-12-08",
+      "titulo": "Radar Fiscal Estadual — teste de 08/12/2026",
+      "resumo": "Duas leis federais publicadas em 07/12 e recuperação de dois prazos no painel: NF-e na Paraíba e ICMS-ST de medicamentos em Pernambuco.",
+      "conteudo": "# Radar Fiscal Estadual — 08/12/2026\n\nVarredura parcial de 04 a 08/12/2026, com recuperação de prazos anteriores.\n\n## PE: ICMS-ST de produtos farmacêuticos migra para o RICMS em janeiro\n\nDecreto PE nº 61.284/2026, arts. 2º, V, 5º, III, e 6º, II; Decreto nº 44.650/2017, Anexo 37, arts. 121 a 137. Publicação em 2026-09-01. Vigência ou produção de efeitos em 2027-01-01.\n\nAté 31/12/2026, os Decretos 28.247/2005 e 42.563/2015 permanecem como referências da sistemática anterior. A partir de 01/01/2027, as regras específicas passam a integrar o Anexo 37 do RICMS/PE e os decretos anteriores são revogados. O art. 127 tem efeitos retroativos a 01/07/2019.\n\nRevisar produtos por NCM/CEST, responsabilidade, inscrições, base de ST e regras do emissor e do ERP antes da virada. Conferir cada cenário em que a ST seja aplicável.\n\nRelevância por empresa: Oncoexo ALTO, Med Fest MÉDIO, LE Logística BAIXO.\n\nhttps://www.sefaz.pe.gov.br/Legislacao/Tributaria/Documents/Legislacao/Decretos/2026/Dec61284_2026.htm\n\n## PB: vedação à referência de NFC-e em NF-e de saída passa a produzir efeitos em 14/12\n\nDecretos PB nº 48.857/2026 e nº 47.316/2025; Ajustes SINIEF 29/2026 e 32/2025. Publicação em 2026-09-29. Vigência ou produção de efeitos em 2026-12-14.\n\nA redação anterior do cronograma previa 05/10/2026 para a entrada em efeito da vedação. A vedação produz efeitos em 14/12/2026. Permanece a exceção para NF-e complementar.\n\nIdentificar o fluxo que referencia NFC-e e homologar antes de 14/12 a emissão para cada hipótese aplicável.\n\nRelevância por empresa: Oncoexo ALTO, Med Fest MÉDIO, LE Logística BAIXO.\n\nhttps://sefaz.pb.gov.br/legislacao/397-decretos-estaduais/icms/icms-2026/17965-decreto-n-48-857-de-28-de-setembro-de-2026\nhttps://www.sefaz.pb.gov.br/legislacao/379-decretos-estaduais/icms/icms-2025/16957-decreto-n-47-316-de-30-de-outubro-de-2025\n\n## SUS terá acompanhamento integrado de estoques de medicamentos\n\nLei nº 15.573/2026, arts. 1º e 2º; Lei nº 8.080/1990, art. 19-M, § 1º. Publicação em 2026-12-07. Vigência ou produção de efeitos em 2027-06-05.\n\nO art. 19-M não continha a determinação específica de acompanhamento integrado e em tempo real do abastecimento. A gestão do SUS passa a ter um sistema integrado de consumo e estoque, com agregação por Estado e DF e administração compartilhada entre as esferas de gestão.\n\nAcompanhar atos de implementação e eventuais exigências em editais e contratos públicos antes de avaliar integração sistêmica.\n\nRelevância por empresa: Oncoexo MÉDIO, Med Fest BAIXO, LE Logística BAIXO.\n\nhttps://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15573.htm\n\n## Lei estabelece requisitos sanitários para implantes cirúrgicos\n\nLei nº 15.572/2026, arts. 2º a 8º. Publicação em 2026-12-07. Vigência ou produção de efeitos em 2026-12-07.\n\nA regulação sanitária de dispositivos médicos já exigia controles conforme o produto. A lei explicita requisitos de materiais e autorização sanitária para implantes cirúrgicos e atribui a notificação de falhas a profissionais e serviços de saúde.\n\nPara quem comercializa implantes, conferir documentação de autorização e regularização do portfólio com a área de Qualidade e acompanhar especificações do órgão sanitário federal.\n\nRelevância por empresa: Oncoexo ALTO, Med Fest BAIXO, LE Logística BAIXO.\n\nhttps://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15572.htm",
+      "origem": "Execução manual do agendamento",
+      "completude": "Parcial",
+      "observacoes": "Houve pesquisa inicial nas 27 UFs. A leitura integral dos diários oficiais e a checagem individual de todas as referências legislativas permanecem parciais. As novidades já registradas por outro radar não foram duplicadas.",
+      "uf": [
+        "PE",
+        "PB",
+        "Federal"
+      ],
+      "novidade_material": true,
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "relatorio-fiscal-farmaceutico-2026-12-08",
       "radar": "Relatório Fiscal Farmacêutico",
       "data": "2026-12-08",
