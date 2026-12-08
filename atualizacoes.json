@@ -1,6 +1,167 @@
 {
   "atualizacoes": [
     {
+      "id": "2026-atc14-nt2025002-v160",
+      "titulo": "NF-e/NFC-e recebem NT 2025.002 v1.60 com implantação escalonada",
+      "resumo": "O Ato Técnico Conjunto 14/2026 aprovou a NT 2025.002 v1.60, novos eventos e DANFE RTC, com primeira implantação em 14/12/2026.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-04",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NF-e",
+        "NFC-e",
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Documentação técnica oficialmente aprovada",
+      "norma": "Ato Técnico Conjunto RFB/Sufis/CGIBS nº 14/2026; NT 2025.002 v1.60",
+      "antes": "Vigoravam versões anteriores dos schemas e validações da NF-e/NFC-e para a RTC.",
+      "depois": "A versão 1.60 acrescenta campos e flexibilizações, com etapas em 14/12/2026, 22/03/2027 e 26/04/2027; também são aprovadas NT 2026.011 v1.00 e NT 2026.010 v1.10.",
+      "providencias": "Atualizar e homologar ERP/emissor por filial; testar devoluções, notas de crédito/débito, ajustes de operações anteriores e arredondamentos. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Portal NF-e — informe da versão 1.60",
+          "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx"
+        },
+        {
+          "titulo": "CGIBS — Ato Técnico Conjunto nº 14/2026",
+          "url": "https://cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
+        }
+      ],
+      "observacoes": "Flexibilização de validação não é dispensa de informação correta. O impacto para LE Logística é indireto quando o documento próprio for CT-e.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "2026-nfse-nt009-releases123-producao",
+      "titulo": "Releases 1, 2 e 3 da NT 009 da NFS-e entram em produção",
+      "resumo": "A NFS-e nacional passou a operar os Releases 1 a 3 da NT 009 v1.02, com novos fatos geradores, ajustes IBS/CBS, validações e endpoints.",
+      "publicacao": "2026-12-04",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "NFS-e",
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "impacto": [
+        "Geral"
+      ],
+      "tipo": "Implantação técnica em produção",
+      "norma": "Nota Técnica CGNFS-e nº 009, versão 1.02 — Releases 1, 2 e 3",
+      "antes": "Os releases estavam previstos/documentados, mas ainda não operavam integralmente no ambiente de produção.",
+      "depois": "Os releases passam a operar em produção em 07/12/2026, com novos endpoints e regras técnicas.",
+      "providencias": "Validar schemas, endpoints, procurações e integração com a Calculadora de Tributos por CNPJ emissor. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Portal NFS-e — implantação dos Releases 1, 2 e 3",
+          "url": "https://www.gov.br/nfse/pt-br/noticias/releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-07-de-dezembro"
+        }
+      ],
+      "observacoes": "Não altera CT-e/MDF-e. Não rejeição até 31/12/2026 não elimina a desconformidade dos campos ausentes.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
+      "id": "2026-anvisa-re4730-re4731-recolhimentos",
+      "titulo": "Anvisa suspende lotes de antibióticos, dobutamina e diluentes",
+      "resumo": "As RE Anvisa 4.730 e 4.731/2026 determinaram suspensão, recolhimento ou apreensão de medicamentos e diluentes com desvios de qualidade ou ausência de registro.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Recolhimento",
+        "Rastreabilidade"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Normas publicadas — medidas de fiscalização sanitária",
+      "norma": "Resoluções-RE Anvisa nº 4.730/2026 e nº 4.731/2026",
+      "antes": "Os lotes/produtos não estavam abrangidos pelas medidas específicas divulgadas nessas resoluções.",
+      "depois": "Ficam suspensos/recolhidos os lotes indicados de amoxicilina+clavulanato, Hytamicina e dobutamina; diluentes Bacwater sem registro são apreendidos.",
+      "providencias": "Bloquear no ERP/WMS, conferir estoque/pedidos/trânsito, segregar unidades e acionar Qualidade, fornecedor e Vigilância Sanitária. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — suspensão e recolhimento de medicamentos",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-lotes-de-dois-antibioticos"
+        }
+      ],
+      "observacoes": "Não altera automaticamente ICMS-ST; LE Logística somente se houver custódia ou transporte.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MUITO ALTO",
+        "LE Logística": "ALTO"
+      }
+    },
+    {
+      "id": "2026-anvisa-re4779-re4793-semaglutida",
+      "titulo": "Anvisa registra Ozivy e Glinovy à base de semaglutida",
+      "resumo": "As RE Anvisa 4.779 e 4.793/2026 aprovaram Ozivy para controle de peso e Glinovy para diabetes tipo 2.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2026-12-07",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Medicamentos",
+        "Anvisa",
+        "Registro sanitário",
+        "GLP-1"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Normas publicadas — registro sanitário",
+      "norma": "Resoluções-RE Anvisa nº 4.779/2026 e nº 4.793/2026",
+      "antes": "Os produtos ainda não possuíam os registros sanitários divulgados.",
+      "depois": "Ozivy e Glinovy passam a ter registros nas indicações e apresentações aprovadas.",
+      "providencias": "Antes de cadastrar ou comprar, validar registro, apresentação, detentor, conservação, preço CMED e NCM/CEST/ICMS-ST por UF. Para Med Fest, a aplicabilidade depende de confirmação da operação/estabelecimento.",
+      "fontes": [
+        {
+          "titulo": "Anvisa — novas canetas de semaglutida",
+          "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida"
+        }
+      ],
+      "observacoes": "Registro sanitário não cria automaticamente preço CMED ou benefício de IBS/CBS.",
+      "radares": [
+        "Relatório Farmacêutico"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      }
+    },
+    {
       "id": "2026-dec13194-cgibs23-regulamentos",
       "titulo": "Decreto 13.194 e Resolução CGIBS 23 alteram regulamentos da CBS e do IBS",
       "resumo": "As normas detalham substituição de documentos fiscais, preservação de créditos, brindes, doações, antecipações, emissão documental e estrutura da DeRE.",
