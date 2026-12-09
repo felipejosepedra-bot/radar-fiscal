@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Histórico pesquisável dos relatórios de monitoramento fiscal arquivados na Central de Inteligência Fiscal">
-<title>Histórico de Relatórios | Central de Inteligência Fiscal</title>
+<title>Novidades por Assunto e Relevância | Central Fiscal</title>
 <style>
 :root{--bg:#f4f7fb;--white:#fff;--line:#dee6f0;--ink:#102339;--muted:#566579;--nav:#0d2337;--blue:#176a9b;--teal:#137d7b;--warning:#a8691b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}a{color:var(--blue)}button,input,select{font:inherit}button{cursor:pointer}
@@ -17,14 +17,69 @@ main{max-width:1240px;padding:32px 22px 90px;margin:auto}h1{font-size:29px;lette
 .headline{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:24px 0 13px}.headline .right{color:var(--muted);font-size:12px}.cards{display:grid;gap:12px}.card{padding:18px 20px}.top{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:9px}.tag{display:inline-flex;border:1px solid #dae9f3;background:#eef7fe;color:#1b618b;border-radius:100px;padding:3px 10px;font-size:11px;font-weight:750}.tag.full{background:#eaf6ef;color:#26704b;border-color:#d7eadc}.tag.partial{background:#fff5e9;color:#945c18;border-color:#eedcbe}.date{margin-left:auto;color:var(--muted);font-size:12px;font-weight:700}.card h3{font-size:16px;line-height:1.4;margin:0 0 7px}.card p{color:#3b4d61}.info{font-size:11px;color:var(--muted);margin-top:7px}.card details{border-top:1px solid #e8edf3;margin-top:14px;padding-top:10px}.card summary{cursor:pointer;color:var(--blue);font-weight:750;list-style:none}.card summary::-webkit-details-marker{display:none}.card summary:before{content:"▸ ";margin-right:6px}.card details[open] summary:before{content:"▾ "}.body{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;background:#f7f9fc;border:1px solid #e6ebf3;border-radius:10px;padding:16px;margin-top:12px;max-height:680px;overflow:auto}
 .empty{padding:45px;text-align:center;border:1px dashed var(--line);border-radius:14px;background:#fff;color:var(--muted)}.footnote{margin-top:30px;color:var(--muted);font-size:12px}button.reset{margin-top:12px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 14px;color:var(--blue);font-weight:700}
 @media(max-width:980px){.filters{grid-template-columns:1fr 1fr}.control:first-child{grid-column:span 2}.stats{grid-template-columns:1fr 1fr}}@media(max-width:580px){main{padding:23px 14px}.topbar{padding:15px 14px;gap:8px}.brand{font-size:14px}.topbar a{padding:7px 9px;font-size:12px}h1{font-size:24px}.stats{grid-template-columns:1fr 1fr}.stat strong{font-size:23px}.filters{grid-template-columns:1fr}.control:first-child{grid-column:span 1}.date{margin-left:0}.card{padding:16px}}
+
+
+/* Visão editorial por assunto — mantém o histórico original, agora secundário */
+.intel-hero{background:linear-gradient(115deg,#12314c,#195778);border:1px solid #2b5e80;color:#fff;border-radius:18px;margin:25px 0 18px;padding:23px 26px;display:flex;justify-content:space-between;align-items:center;gap:22px}
+.intel-hero h2{font-size:19px;margin:0 0 6px}.intel-hero p{color:#d3e7f3;max-width:620px;font-size:13px}
+.intel-count{font-size:37px;font-weight:850;line-height:1.1;text-align:right}.intel-count span{display:block;font-size:11px;font-weight:650;color:#d3e7f3;letter-spacing:.4px}
+.intel-filter{border:1px solid var(--line);border-radius:16px;padding:19px 20px;background:#fff;margin-bottom:18px}
+.intel-filter h2{font-size:16px;margin:0 0 12px}.intel-grid{display:grid;grid-template-columns:1.8fr 1fr 1fr 1fr;gap:11px}
+.intel-field label{font-size:11px;font-weight:800;color:#617189;display:block;margin-bottom:5px}
+.intel-field input,.intel-field select{height:41px;width:100%;background:white;border:1px solid #d6e1eb;border-radius:9px;padding:8px 10px;color:#182d45;min-width:0}
+.intel-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;flex-wrap:wrap}
+.intel-footer button{background:#edf5fa;color:#145478;border:1px solid #d8e6ed;border-radius:9px;padding:8px 13px;font-weight:750}
+.intel-filter .hint{font-size:12px;color:#607187}.intel-groups{display:grid;gap:19px}
+.intel-group{border:1px solid var(--line);background:#fff;border-radius:16px;overflow:hidden}
+.intel-group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f5f8fc;border-bottom:1px solid var(--line);padding:15px 19px;flex-wrap:wrap}
+.intel-group-head h2{font-size:17px;letter-spacing:-.3px;margin:0}.intel-group-head span{font-size:12px;color:#53697c;font-weight:750}
+.intel-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.intel-card{padding:20px 21px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.intel-card:nth-child(2n){border-right:0}.intel-card h3{font-size:16px;line-height:1.42;margin:11px 0 7px;letter-spacing:-.2px}.intel-card p{color:#465c70;font-size:13px;line-height:1.55}
+.intel-tags{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.intel-chip{display:inline-flex;padding:4px 9px;border-radius:7px;background:#edf3f9;color:#45657c;font-size:11px;font-weight:800}
+.intel-chip.priority{margin-left:auto}.intel-chip.priority.muito-alto{background:#fee9e9;color:#9f2525}.intel-chip.priority.alto{background:#fff0db;color:#925416}.intel-chip.priority.medio{background:#e6f2fe;color:#1d6193}.intel-chip.priority.baixo{background:#eef2f6;color:#657486}
+.intel-meta{font-size:11px;color:#62738a;display:flex;gap:12px;flex-wrap:wrap;margin:13px 0 10px}
+.intel-relevance{font-size:11px;color:#526477;margin-top:9px}.intel-relevance strong{color:#203c54}
+.intel-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.intel-source{display:inline-flex;padding:9px 12px;border-radius:8px;text-decoration:none!important;background:#126d9a;color:white!important;font-size:12px;font-weight:800}
+.intel-source:hover{background:#095177}.intel-details{border-top:1px solid #e1e9f1;margin-top:15px;padding-top:11px}.intel-details summary{cursor:pointer;color:#16648f;font-weight:800;font-size:12px}.intel-details .intel-analysis{padding:12px 0 2px}.intel-details .intel-analysis h4{font-size:11px;text-transform:uppercase;color:#65778a;letter-spacing:.6px;margin:12px 0 5px}.intel-details .intel-analysis p{white-space:pre-wrap}
+.intel-details .intel-analysis a{display:block;color:#165e8a;font-weight:700;overflow-wrap:anywhere;margin-top:6px;font-size:12px}
+.intel-empty{border:1px dashed #c9d9e6;padding:30px 20px;text-align:center;background:#fff;border-radius:13px;color:#64758a}
+.archive-box{margin-top:24px;border:1px solid var(--line);background:#fff;border-radius:16px;overflow:hidden}.archive-box>summary{padding:18px 21px;cursor:pointer;list-style:none;font-weight:850;font-size:15px;background:#f6f9fc}.archive-box>summary::-webkit-details-marker{display:none}.archive-box>summary::before{content:'▸';margin-right:10px;color:#176a9b}.archive-box[open]>summary::before{content:'▾'}.archive-inner{padding:0 18px 20px}
+.intel-hint{color:#53697e;font-size:12px;margin:11px 0 19px}
+@media(max-width:1050px){.intel-grid{grid-template-columns:1fr 1fr}.intel-cards{grid-template-columns:1fr}.intel-card{border-right:0}}
+@media(max-width:600px){.intel-hero{flex-direction:column;align-items:flex-start;padding:19px}.intel-count{text-align:left}.intel-grid{grid-template-columns:1fr}.intel-card{padding:17px}.archive-inner{padding:0 10px 14px}}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="brand">◈ Central de Inteligência Fiscal</div><a href="./index.html">← Voltar ao painel legislativo</a></header>
 <main>
 <div style="color:#176a9b;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase">Arquivo de monitoramentos</div>
-<h1>Histórico de relatórios agendados</h1>
-<p class="lead">Pesquise os resultados antigos por radar, palavra-chave e data da execução. Este arquivo complementa o painel de atos normativos e preserva registros de verificações que já foram enviadas.</p>
+<h1>O que mudou na legislação?</h1>
+<p class="lead">Cada assunto tem título próprio, estado, relevância por empresa, consequências práticas e acesso direto à fonte oficial. Os relatórios de execução continuam arquivados logo abaixo.</p>
+
+<section class="intel-hero" aria-label="Inteligência fiscal por assunto">
+  <div><h2>Mudanças concretas, com contexto e providências</h2><p>Não apenas “Radar Estadual de uma data”. Cada registro abaixo descreve uma alteração ou orientação identificada no acervo público, classificada por assunto e relevância.</p></div>
+  <div class="intel-count" id="intelTotal">—<span>atualizações com fonte</span></div>
+</section>
+<section class="intel-filter" aria-label="Filtros por assunto e importância">
+  <h2>Encontre o impacto na sua operação</h2>
+  <div class="intel-grid">
+    <div class="intel-field"><label for="intelBusca">Assunto, medicamento, NCM ou norma</label><input id="intelBusca" type="search" placeholder="Ex.: medicamentos ICMS-ST, tenecteplase, Bahia..."></div>
+    <div class="intel-field"><label for="intelEmpresa">Relevância para</label><select id="intelEmpresa"><option>Oncoexo</option><option>LE Logística</option><option>Med Fest</option></select></div>
+    <div class="intel-field"><label for="intelUf">Estado</label><select id="intelUf"><option value="">Todas as UFs</option><option>Federal</option><option>PE</option><option>PB</option><option>CE</option><option>BA</option><option>PA</option><option>MG</option><option>SP</option><option>RO</option><option value="OUTRAS">Outras UFs</option></select></div>
+    <div class="intel-field"><label for="intelNivel">Importância mínima</label><select id="intelNivel"><option value="">Todas, inclusive sem classificação</option><option value="4">MUITO ALTO</option><option value="3">ALTO ou superior</option><option value="2">MÉDIO ou superior</option><option value="1">BAIXO ou superior</option></select></div>
+    <div class="intel-field"><label for="intelTema">Assunto principal</label><select id="intelTema"><option value="">Todos os assuntos</option></select></div>
+    <div class="intel-field"><label for="intelOrdem">Organização</label><select id="intelOrdem"><option value="prioridade">Maior importância primeiro</option><option value="recente">Mais recentes primeiro</option><option value="vigencia">Próximas vigências</option></select></div>
+    <div class="intel-field"><label for="intelDesde">Publicado desde</label><input id="intelDesde" type="date"></div>
+    <div class="intel-field"><label for="intelAte">Publicado até</label><input id="intelAte" type="date"></div>
+  </div>
+  <div class="intel-footer"><span class="hint" id="intelCount">Carregando normas e orientações verificadas...</span><button id="intelLimpar" type="button">Limpar filtros</button></div>
+</section>
+<section id="intelGrupos" class="intel-groups" aria-label="Novidades legislativas organizadas por assunto"><div class="intel-empty">Carregando registros com fonte oficial...</div></section>
+<p class="intel-hint">As classificações reproduzem a relevância cadastrada por empresa. A existência de uma norma nacional não comprova, por si só, sua implementação em cada UF. Sempre consulte o texto vigente na fonte oficial.</p>
+<details class="archive-box" id="arquivoRelatorios"><summary>Arquivo histórico: relatórios completos dos radares (por data de execução)</summary><div class="archive-inner">
 <div class="note"><strong>Limitação da recuperação:</strong> vários avisos antigos continham somente um resumo curto. Eles estão sinalizados como “Resumo recuperado”, e não como relatório completo. Consulte as normas nas fontes oficiais antes de aplicar qualquer providência tributária. Não houve nova validação legal neste processo de arquivamento.</div>
 <div class="stats">
 <div class="stat"><small>Registros no arquivo</small><strong id="total">—</strong></div>
@@ -44,7 +99,8 @@ main{max-width:1240px;padding:32px 22px 90px;margin:auto}h1{font-size:29px;lette
 </section>
 <div class="headline"><h2>Registros históricos</h2><div class="right" id="range"></div></div>
 <div class="cards" id="cards"><div class="empty">Carregando histórico de relatórios...</div></div>
-<p class="footnote">Fonte dos registros: resultados de execuções de agendamentos e trechos de notificações recebidas. O Radar de Isenções de Medicamentos ainda não possuía execução concluída recuperável no momento do arquivamento.</p>
+<p class="footnote">Este arquivo secundário mantém relatórios completos e resumos históricos por data da execução. As mudanças concretas ficam acima, organizadas por assunto e com links diretos às fontes oficiais.</p>
+</div></details>
 </main>
 <script>
 'use strict';
@@ -71,5 +127,83 @@ async function load(){
 $('reset').addEventListener('click',()=>{['search','radar','from','to','quality'].forEach(x=>$(x).value='');render()});
 load();
 </script>
+
+<script>
+(function(){
+ 'use strict';
+ var sourceItems=[];
+ var $=function(id){return document.getElementById(id);};
+ var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+ var fold=function(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();};
+ var date=function(s){if(!/^\d{4}-\d{2}-\d{2}$/.test(s||''))return 'A confirmar';return s.slice(8)+'/'+s.slice(5,7)+'/'+s.slice(0,4);};
+ var weights={'BAIXO':1,'MÉDIO':2,'ALTO':3,'MUITO ALTO':4};
+ function importance(d,company){return (d.relevancia&&d.relevancia[company])||'Não classificada';}
+ function number(d,company){return weights[importance(d,company)]||0;}
+ function subject(d){
+  var txt=fold([d.titulo,d.norma].concat(d.tema||[]).join(' '));
+  var med=/medicament|farmac|insumo hospitalar|deferiprona|tenecteplase|omalizumabe/.test(txt);
+  if(/icms-st|substituicao tributaria|\\bmva\\b|\\bpmc\\b/.test(txt)&&med)return 'ICMS-ST de medicamentos';
+  if(/isenc|beneficio.*medicament|convenio (icms )?(87\\/2002|140\\/2001|162\\/1994)/.test(txt))return 'Isenções e benefícios de medicamentos';
+  if(/anvisa|cmed|recolhimento|falsific|registro sanitario/.test(txt))return 'Anvisa, CMED e segurança de medicamentos';
+  if(med)return 'Medicamentos e distribuição';
+  if(/ct-e|mdf-e|ciot|antt|frete|transport|logistica/.test(txt))return 'Transporte e CT-e';
+  if(/nf-e|nfc-e|nfs-e|documentos fiscais|nota tecnica|dfe/.test(txt))return 'Documentos fiscais e notas técnicas';
+  if(/ibs|cbs|reforma tributaria|imposto seletivo/.test(txt))return 'Reforma Tributária';
+  if(/icms|difal|credito outorgado|fronteira/.test(txt))return 'ICMS estadual e benefícios';
+  if(/iss|servico/.test(txt))return 'ISS e serviços';
+  return 'Obrigações, prazos e outros temas';
+ }
+ function labelClass(level){return fold(level).replace(/\\s+/g,'-').replace(/[^a-z-]/g,'');}
+ function validSource(d){return (d.fontes||[]).find(function(x){return x&&typeof x.url==='string'&&/^https:\\/\\//.test(x.url);});}
+ function distinct(a){return Array.from(new Set(a));}
+ function filters(){
+  return {q:fold($('intelBusca').value.trim()),empresa:$('intelEmpresa').value,uf:$('intelUf').value,nivel:Number($('intelNivel').value)||0,tema:$('intelTema').value,ordem:$('intelOrdem').value,desde:$('intelDesde').value,ate:$('intelAte').value};
+ }
+ function viewCard(d,f){
+  var pri=importance(d,f.empresa),v=d.vigencia&&/^\d{4}-\d{2}-\d{2}$/.test(d.vigencia);
+  var src=validSource(d),tags=(d.uf||[]).map(function(uf){return '<span class="intel-chip">'+esc(uf)+'</span>';}).join('');
+  var sources=(d.fontes||[]).filter(function(s){return s&&/^https:\\/\\//.test(s.url||'');}).map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.titulo||'Texto oficial')+' ↗</a>';}).join('');
+  var rels=['Oncoexo','Med Fest','LE Logística'].map(function(k){return d.relevancia&&d.relevancia[k] ? esc(k)+': <strong>'+esc(d.relevancia[k])+'</strong>' : '';}).filter(Boolean).join(' · ');
+  return '<article class="intel-card" id="evento-'+esc(d.id||'')+'"><div class="intel-tags">'+tags+'<span class="intel-chip priority '+labelClass(pri)+'">'+esc(f.empresa)+': '+esc(pri)+'</span></div>'
+    +'<h3>'+esc(d.titulo)+'</h3><p>'+esc(d.resumo||'Sem resumo disponível')+'</p>'
+    +'<div class="intel-meta"><span><strong>Publicação:</strong> '+date(d.publicacao)+'</span><span><strong>Efeitos:</strong> '+(v?date(d.vigencia):'verificar texto oficial')+'</span><span>'+esc(d.tipo||'Ato publicado')+'</span></div>'
+    +(rels?'<div class="intel-relevance">'+rels+'</div>':'')
+    +'<div class="intel-actions"><a class="intel-source" href="'+esc(src.url)+'" target="_blank" rel="noopener noreferrer">↗ Consultar fonte oficial</a></div>'
+    +'<details class="intel-details"><summary>Antes, depois e o que fazer</summary><div class="intel-analysis">'
+    +'<h4>Regra anterior</h4><p>'+esc(d.antes||'Não detalhada no registro')+'</p>'
+    +'<h4>Nova regra / interpretação</h4><p>'+esc(d.depois||'Conferir texto oficial')+'</p>'
+    +'<h4>Providência prática</h4><p>'+esc(d.providencias||'Conferir o enquadramento da operação')+'</p>'
+    +'<h4>Fundamento</h4><p>'+esc(d.norma||'Não identificado')+'</p>'+sources+'</div></details></article>';
+ }
+ function renderTopics(){
+  var f=filters(),arr=sourceItems.filter(function(d){
+    var txt=fold([d.titulo,d.resumo,d.norma,d.providencias].concat(d.tema||[],d.uf||[]).join(' '));
+    return (!f.q||txt.includes(f.q))&&(!f.uf||(f.uf==='OUTRAS'?(d.uf||[]).some(function(u){return !['Federal','PE','PB','CE','BA','PA','MG','SP','RO'].includes(u);}):(d.uf||[]).includes(f.uf)))
+      &&(!f.tema||subject(d)===f.tema)&&(!f.nivel||number(d,f.empresa)>=f.nivel)
+      &&(!f.desde||d.publicacao>=f.desde)&&(!f.ate||d.publicacao<=f.ate);
+  });
+  arr.sort(function(a,b){if(f.ordem==='recente')return b.publicacao.localeCompare(a.publicacao);if(f.ordem==='vigencia')return (a.vigencia||'9999').localeCompare(b.vigencia||'9999');return number(b,f.empresa)-number(a,f.empresa)||b.publicacao.localeCompare(a.publicacao);});
+  var groups=new Map();
+  arr.forEach(function(d){var s=subject(d);if(!groups.has(s))groups.set(s,[]);groups.get(s).push(d);});
+  $('intelTotal').innerHTML=sourceItems.length+'<span>registros com fonte</span>';
+  $('intelCount').textContent=arr.length+' atualizações encontradas · '+groups.size+' assuntos · prioridade avaliada para '+f.empresa;
+  var markup=Array.from(groups.entries()).map(function(p){
+   return '<section class="intel-group"><div class="intel-group-head"><h2>'+esc(p[0])+'</h2><span>'+p[1].length+' '+(p[1].length===1?'atualização':'atualizações')+'</span></div><div class="intel-cards">'+p[1].map(function(d){return viewCard(d,f);}).join('')+'</div></section>';
+  }).join('');
+  $('intelGrupos').innerHTML=markup||'<div class="intel-empty">Nenhuma atualização corresponde aos filtros escolhidos. Tente outra UF, assunto ou nível de relevância.</div>';
+ }
+ function setupTopics(rows){
+  var seen=new Set();
+  sourceItems=rows.filter(function(d){if(!d||!d.id||!d.titulo||!d.publicacao||!validSource(d)||seen.has(d.id))return false;seen.add(d.id);return true;});
+  var cats=distinct(sourceItems.map(subject)).sort(function(a,b){return a.localeCompare(b,'pt-BR');});
+  $('intelTema').innerHTML='<option value="">Todos os assuntos</option>'+cats.map(function(x){return '<option value="'+esc(x)+'">'+esc(x)+'</option>';}).join('');
+  renderTopics();
+ }
+ ['intelBusca','intelEmpresa','intelUf','intelNivel','intelTema','intelOrdem','intelDesde','intelAte'].forEach(function(id){$(id).addEventListener(id==='intelBusca'||id==='intelDesde'||id==='intelAte'?'input':'change',renderTopics);});
+ $('intelLimpar').addEventListener('click',function(){['intelBusca','intelUf','intelNivel','intelTema','intelDesde','intelAte'].forEach(function(x){$(x).value='';});$('intelEmpresa').value='Oncoexo';$('intelOrdem').value='prioridade';renderTopics();});
+ fetch('./atualizacoes.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(function(d){if(!Array.isArray(d.atualizacoes))throw Error('Formato inesperado');setupTopics(d.atualizacoes);}).catch(function(e){$('intelGrupos').innerHTML='<div class="intel-empty">Não foi possível carregar as normas verificadas: '+esc(e.message)+'. O histórico continua disponível abaixo.</div>';$('intelCount').textContent='Sem dados atualizados';});
+})();
+</script>
+
 </body>
 </html>
