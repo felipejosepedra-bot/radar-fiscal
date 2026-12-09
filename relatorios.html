@@ -198,6 +198,7 @@ load();
   var cats=distinct(sourceItems.map(subject)).sort(function(a,b){return a.localeCompare(b,'pt-BR');});
   $('intelTema').innerHTML='<option value="">Todos os assuntos</option>'+cats.map(function(x){return '<option value="'+esc(x)+'">'+esc(x)+'</option>';}).join('');
   renderTopics();
+  if(location.hash.indexOf('#evento-')===0){try{var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(el)el.scrollIntoView({block:'center'});}catch(e){/* hash inválido */}}
  }
  ['intelBusca','intelEmpresa','intelUf','intelNivel','intelTema','intelOrdem','intelDesde','intelAte'].forEach(function(id){$(id).addEventListener(id==='intelBusca'||id==='intelDesde'||id==='intelAte'?'input':'change',renderTopics);});
  $('intelLimpar').addEventListener('click',function(){['intelBusca','intelUf','intelNivel','intelTema','intelDesde','intelAte'].forEach(function(x){$(x).value='';});$('intelEmpresa').value='Oncoexo';$('intelOrdem').value='prioridade';renderTopics();});
