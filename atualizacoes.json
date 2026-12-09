@@ -1,6 +1,194 @@
 {
   "atualizacoes": [
     {
+      "id": "pa-doe-20261126-acordao10100-medicamento-ncm-conv87",
+      "titulo": "Pará publica decisão sobre isenção do Convênio 87/2002 e NCM atualizada",
+      "resumo": "Acórdão 10.100 da 2ª CPJ do Pará, julgado em 15/10/2026 e publicado no DOE de 26/11/2026, manteve isenção em operação com medicamento destinado à Administração Pública quando a divergência de NCM decorria apenas da atualização da nomenclatura, permanecendo coincidentes descrição e apresentação do item 101.",
+      "publicacao": "2026-11-26",
+      "vigencia": "",
+      "uf": [
+        "PA"
+      ],
+      "tema": [
+        "ICMS",
+        "DIFAL",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "NCM",
+        "Jurisprudência administrativa"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Acórdão administrativo publicado — orientação interpretativa, sem alteração de convênio",
+      "norma": "Acórdão nº 10.100, 2ª CPJ/PA; art. 42 do Anexo II do RICMS/PA; Convênio ICMS 87/2002",
+      "antes": "Controvérsia fiscal do caso: autuação considerava NCM divergente da descrita no Anexo Único do Convênio ICMS 87/2002, ainda que relacionada à atualização da nomenclatura.",
+      "depois": "Decisão no caso concreto manteve isenção e afastou a exigência ao reconhecer correspondência da descrição/apresentação do medicamento do item 101; o art. 42 do Anexo II do RICMS/PA foi interpretado como abrangendo operações internas e interestaduais destinadas a órgão público, sem afastamento automático por mera atualização de NCM.",
+      "providencias": "Oncoexo: documentar correspondência entre NCM histórica/atual e descrição/apresentação de medicamentos vendidos para órgãos públicos no Pará; preservar cadastro, XML e fundamento legal. Não estender automaticamente a decisão a outras NCMs/operações nem alterar WinThor sem validação. Med Fest: depende de confirmação da operação/estabelecimento. LE Logística: sem benefício de transporte criado pela decisão.",
+      "fontes": [
+        {
+          "titulo": "DOE/PA de 26/11/2026, página 11 — Acórdão 10.100",
+          "url": "https://www.ioepa.com.br/arquivos/2026/2026.11.26.DOE.pdf#page=11"
+        },
+        {
+          "titulo": "CONFAZ — Convênio ICMS 87/2002",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        }
+      ],
+      "observacoes": "Julgamento em 15/10/2026, publicação em 26/11/2026. Decisão administrativa específica, não norma geral nem mudança no texto do Convênio 87/2002. Não publicar identificadores de contribuintes/processos.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv136-tenecteplase",
+      "titulo": "Convênio 136/2026 inclui tenecteplase 25 mg e altera NCM de referência para 2027",
+      "resumo": "A ratificação nacional do Convênio ICMS 136/2026 em 07/12/2026 altera o inciso XVI do Convênio 140/2001: a tenecteplase, antes 40 e 50 mg na NCM 3004.90.99, passa a constar com 25, 40 e 50 mg na NCM 3004.90.19, produzindo efeitos em 01/01/2027.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Convênio 140/2001",
+        "NCM",
+        "Apresentação"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — mudança de NCM e de concentração com efeitos futuros",
+      "norma": "Convênio ICMS 136/2026; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Inciso XVI do Convênio 140/2001: Tenecteplase 40 mg e 50 mg, NCM 3004.90.99.",
+      "depois": "Inciso XVI passa a descrever Tenecteplase 25 mg, 40 mg e 50 mg, NCM 3004.90.19; efeitos a partir de 01/01/2027.",
+      "providencias": "Oncoexo: cruzar descrições/registro Anvisa, concentrações e NCM do cadastro de tenecteplase; verificar incorporação e condições estaduais PE/PB/CE/BA/PA, CFOP, CST e crédito antes de atualizar WinThor 203/514/4000; evitar aplicar a mudança antes de sua data de efeitos. Med Fest: confirmar efetiva operação. LE Logística: impacto tributário direto não demonstrado.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 136/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV136_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 140/2001 (redação anterior)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2001/CV140_01"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Convênio publicado em 18/11/2026 e ratificado em 07/12/2026. Diferença de concentração e NCM nacional comprovada; ainda não confirmada aplicação de forma idêntica por todos os estados. Não representa exclusão geral de tenecteplase.",
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv135-omalizumabe-item273",
+      "titulo": "Convênio 135/2026: omalizumabe muda de apresentação no item 273 em 2028",
+      "resumo": "Convênio 135/2026, ratificado em 07/12/2026, substitui a redação do item 273 do Convênio ICMS 87/2002: omalizumabe 150 mg em frasco-ampola de pó liofilizado dá lugar à referência a seringas preenchidas de 75 mg e 150 mg, com efeitos em 01/01/2028.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2028-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "Convênio 87/2002",
+        "Alteração de apresentação"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — substituição de apresentação com efeitos em 2028",
+      "norma": "Convênio ICMS 135/2026, cláusula primeira, II, item 273; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Item 273 do Convênio ICMS 87/2002: Omalizumabe 150 mg, pó liofilizado por frasco-ampola; fármaco NCM 3002.13.00 e medicamento NCM 3002.15.90.",
+      "depois": "Item 273 passa a descrever Omalizumabe 75 mg e 150 mg em seringa preenchida, com as mesmas classificações NCM de fármaco 3002.13.00 e de medicamento 3002.15.90. A apresentação em frasco-ampola deixa de aparecer na nova redação nacional, que produz efeitos em 01/01/2028.",
+      "providencias": "Oncoexo: segregar produtos e apresentações de omalizumabe em frasco-ampola versus seringas, revisar o efeito futuro por filial e fornecedor/destinatário antes da mudança de isenção ou cadastro no WinThor. Med Fest: enquadramento depende de operação/estabelecimento. LE Logística: sem mudança tributária do frete.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 135/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV135_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 87/2002 (redação anterior)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Publicação original do Convênio 135 em 18/11/2026; ratificação 07/12/2026. Efeito apenas em 2028. Não se pode afirmar perda imediata de isenção da apresentação antiga em cada estado sem validar a internalização estadual.",
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
+      "id": "confaz-ad31-2026-cv135-deferiprona-item31",
+      "titulo": "Convênio 135/2026: deferiprona 1.000 mg passa a constar do item 31 para 2027",
+      "resumo": "Ratificação nacional no DOU de 07/12/2026 do Convênio ICMS 135/2026, que altera o item 31 do Convênio 87/2002: além da deferiprona 500 mg, prevê comprimido revestido de liberação modificada de 1.000 mg, com efeitos a partir de 01/01/2027.",
+      "publicacao": "2026-12-07",
+      "vigencia": "2027-01-01",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "ICMS",
+        "Isenção de medicamentos",
+        "Fornecimento a órgãos públicos",
+        "Convênio 87/2002"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Geral"
+      ],
+      "tipo": "Ratificação nacional — alteração de anexo com efeitos futuros",
+      "norma": "Convênio ICMS 135/2026, cláusula primeira, I, item 31; Ato Declaratório CONFAZ 31/2026",
+      "antes": "Item 31: Deferiprona 500 mg por comprimido. Fármaco deferiprona NCM 2942.00.00; medicamento NCM 3003.90.58/3004.90.49.",
+      "depois": "Item 31: mantém 500 mg por comprimido e passa a listar Deferiprona 1.000 mg, comprimido revestido de liberação modificada; NCMs do item mantidas (fármaco 2942.00.00, medicamentos 3003.90.58/3004.90.49). Produz efeitos em 01/01/2027.",
+      "providencias": "Oncoexo: localizar registros de deferiprona 500/1000 mg por apresentação, identificar vendas a órgãos públicos, conferir legislação de cada filial PE/PB/CE/BA/PA e requisitos do Convênio 87/2002 antes de parametrizar WinThor rotinas 514/4000. Med Fest: aplicabilidade depende de confirmação da operação/estabelecimento. LE Logística: sem efeito direto no imposto sobre frete.",
+      "fontes": [
+        {
+          "titulo": "CONFAZ — Convênio ICMS 135/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV135_26"
+        },
+        {
+          "titulo": "CONFAZ — Convênio 87/2002 (redação de referência)",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV087_02"
+        },
+        {
+          "titulo": "CONFAZ — Ato Declaratório 31/2026",
+          "url": "https://www.confaz.fazenda.gov.br/legislacao/atos-declaratorios/2026/ato-declaratorio-31-26"
+        }
+      ],
+      "observacoes": "Convênio celebrado em 17/11 e publicado em 18/11/2026; fato novo monitorado é a ratificação de 07/12. Ratificação nacional confirmada; incorporação/alcance por PE, PB, CE, BA e PA não comprovados. Não presumir isenção automática, especialmente sem conferência de destinatário e apresentação.",
+      "relevancia": {
+        "Oncoexo": "ALTO",
+        "LE Logística": "BAIXO"
+      },
+      "radares": [
+        "Isenções de Medicamentos"
+      ]
+    },
+    {
       "id": "mg-decreto-49326-2026-cte-simplificado",
       "titulo": "MG amplia o agrupamento no CT-e Simplificado e revoga a previsão de EPEC",
       "resumo": "O Decreto nº 49.326/2026 permite agrupar prestações que terminem em municípios distintos da mesma UF, atendidos os demais requisitos do CT-e Simplificado.",
