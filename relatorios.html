@@ -142,8 +142,8 @@ load();
  function subject(d){
   var txt=fold([d.titulo,d.norma].concat(d.tema||[]).join(' '));
   var med=/medicament|farmac|insumo hospitalar|deferiprona|tenecteplase|omalizumabe/.test(txt);
-  if(/icms-st|substituicao tributaria|\\bmva\\b|\\bpmc\\b/.test(txt)&&med)return 'ICMS-ST de medicamentos';
-  if(/isenc|beneficio.*medicament|convenio (icms )?(87\\/2002|140\\/2001|162\\/1994)/.test(txt))return 'Isenções e benefícios de medicamentos';
+  if(/icms-st|substituicao tributaria|\bmva\b|\bpmc\b/.test(txt)&&med)return 'ICMS-ST de medicamentos';
+  if(/isenc|beneficio.*medicament|convenio (icms )?(87\/2002|140\/2001|162\/1994)/.test(txt))return 'Isenções e benefícios de medicamentos';
   if(/anvisa|cmed|recolhimento|falsific|registro sanitario/.test(txt))return 'Anvisa, CMED e segurança de medicamentos';
   if(med)return 'Medicamentos e distribuição';
   if(/ct-e|mdf-e|ciot|antt|frete|transport|logistica/.test(txt))return 'Transporte e CT-e';
@@ -153,8 +153,8 @@ load();
   if(/iss|servico/.test(txt))return 'ISS e serviços';
   return 'Obrigações, prazos e outros temas';
  }
- function labelClass(level){return fold(level).replace(/\\s+/g,'-').replace(/[^a-z-]/g,'');}
- function validSource(d){return (d.fontes||[]).find(function(x){return x&&typeof x.url==='string'&&/^https:\\/\\//.test(x.url);});}
+ function labelClass(level){return fold(level).replace(/\s+/g,'-').replace(/[^a-z-]/g,'');}
+ function validSource(d){return (d.fontes||[]).find(function(x){return x&&typeof x.url==='string'&&/^https:\/\//.test(x.url);});}
  function distinct(a){return Array.from(new Set(a));}
  function filters(){
   return {q:fold($('intelBusca').value.trim()),empresa:$('intelEmpresa').value,uf:$('intelUf').value,nivel:Number($('intelNivel').value)||0,tema:$('intelTema').value,ordem:$('intelOrdem').value,desde:$('intelDesde').value,ate:$('intelAte').value};
@@ -162,7 +162,7 @@ load();
  function viewCard(d,f){
   var pri=importance(d,f.empresa),v=d.vigencia&&/^\d{4}-\d{2}-\d{2}$/.test(d.vigencia);
   var src=validSource(d),tags=(d.uf||[]).map(function(uf){return '<span class="intel-chip">'+esc(uf)+'</span>';}).join('');
-  var sources=(d.fontes||[]).filter(function(s){return s&&/^https:\\/\\//.test(s.url||'');}).map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.titulo||'Texto oficial')+' ↗</a>';}).join('');
+  var sources=(d.fontes||[]).filter(function(s){return s&&/^https:\/\//.test(s.url||'');}).map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.titulo||'Texto oficial')+' ↗</a>';}).join('');
   var rels=['Oncoexo','Med Fest','LE Logística'].map(function(k){return d.relevancia&&d.relevancia[k] ? esc(k)+': <strong>'+esc(d.relevancia[k])+'</strong>' : '';}).filter(Boolean).join(' · ');
   return '<article class="intel-card" id="evento-'+esc(d.id||'')+'"><div class="intel-tags">'+tags+'<span class="intel-chip priority '+labelClass(pri)+'">'+esc(f.empresa)+': '+esc(pri)+'</span></div>'
     +'<h3>'+esc(d.titulo)+'</h3><p>'+esc(d.resumo||'Sem resumo disponível')+'</p>'
