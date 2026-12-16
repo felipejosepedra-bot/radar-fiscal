@@ -200,16 +200,13 @@
         "Recolhimento"
       ],
       "impacto": [
-        "Oncoexo",
-        "Med Fest",
-        "LE Logística",
         "Geral"
       ],
       "tipo": "Medida sanitária preventiva",
       "norma": "Resolução-RE Anvisa nº 4.884/2026, arts. 1º e 2º e Anexo",
       "antes": "Os lotes ainda não estavam sujeitos a esta medida específica. A RDC Anvisa nº 665/2022 já disciplinava as boas práticas de fabricação.",
       "depois": "O ato determina recolhimento e suspensão de fabricação, comercialização e distribuição dos componentes identificados no anexo, abrangendo lotes a partir de 19/05/2026.",
-      "providencias": "Cruzar marca e fabricante no cadastro. Se houver lote afetado, bloquear expedição, segregar o estoque, interromper a entrega e seguir as instruções de recolhimento do fabricante.",
+      "providencias": "Se houver lote afetado, bloquear expedição, segregar o estoque, interromper a entrega e seguir as instruções de recolhimento do fabricante.",
       "fontes": [
         {
           "titulo": "AnvisaLegis — texto da Resolução-RE nº 4.884",
@@ -220,14 +217,14 @@
           "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-componentes-para-implantes-odontologicos"
         }
       ],
-      "observacoes": "O comunicado usa a grafia comercial Consit. A incidência operacional depende da presença do produto no estoque, catálogo ou trânsito. A verificação de lotes é imediata.",
+      "observacoes": "O comunicado usa a grafia comercial Consit. Sem vínculo identificado com a distribuição de medicamentos oncológicos ou com as demais operações monitoradas. A medida exige ação imediata de quem comercializa, armazena ou transporta os lotes atingidos.",
       "radares": [
         "Fiscal Estadual"
       ],
       "relevancia": {
-        "Oncoexo": "MUITO ALTO",
-        "Med Fest": "MÉDIO",
-        "LE Logística": "ALTO"
+        "Oncoexo": "BAIXO",
+        "Med Fest": "BAIXO",
+        "LE Logística": "BAIXO"
       }
     },
     {
