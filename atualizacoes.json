@@ -1,6 +1,52 @@
 {
   "atualizacoes": [
     {
+      "id": "federal-atc-17-2026-split-payment-manuais-v120",
+      "titulo": "Nacional — split payment: integração e OpenAPI passam à versão 1.2.0",
+      "resumo": "Receita Federal e CGIBS aprovaram novas versões da documentação da Plataforma Pública de Split Payment para IBS e CBS. O ato atualiza a especificação de integração e não fixa data de uso obrigatório pelos contribuintes.",
+      "publicacao": "2026-12-21",
+      "vigencia": "2026-12-21",
+      "uf": [
+        "Federal"
+      ],
+      "tema": [
+        "Reforma Tributária",
+        "Split payment",
+        "IBS",
+        "CBS"
+      ],
+      "impacto": [
+        "Oncoexo",
+        "Med Fest",
+        "LE Logística",
+        "Geral"
+      ],
+      "tipo": "Aprovação de documentação técnica",
+      "norma": "Ato Técnico Conjunto RFB/SUARA/CGIBS/Diretoria-Executiva nº 17/2026, arts. 1º a 3º; Ato Técnico Conjunto nº 5/2026",
+      "antes": "O Ato Técnico Conjunto nº 5/2026 aprovava as versões 1.1.1 do Manual de Integração e do documento OpenAPI.",
+      "depois": "O Ato nº 17 aprovou o Manual de Integração e o documento OpenAPI na versão 1.2.0, Guia Introdutório 1.0.0 e Manuais de Operações, Segurança e Tempos 1.1.0. Revisões do terceiro componente da versão servem apenas para correções materiais ou de redação e formato.",
+      "providencias": "Conferir com prestadores de pagamento e fornecedores de ERP a compatibilidade de suas integrações e preparar testes de vínculo entre documento fiscal e pagamento e de conciliação. Aguardar eventual cronograma específico de homologação, produção e obrigatoriedade.",
+      "fontes": [
+        {
+          "titulo": "CGIBS — íntegra do Ato Técnico Conjunto nº 17/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf"
+        },
+        {
+          "titulo": "CGIBS — versão anterior aprovada pelo Ato Técnico Conjunto nº 5/2026",
+          "url": "https://www.cgibs.gov.br/upload/arquivos/202609/24094106-ato-tecnico-conjunto-5-rfb-cgibs-assinado-assinado.pdf"
+        }
+      ],
+      "observacoes": "A vigência em 21/12/2026 refere-se à aprovação da documentação. A aplicabilidade operacional depende da integração e do cronograma que os órgãos vierem a divulgar.",
+      "radares": [
+        "Fiscal Estadual"
+      ],
+      "relevancia": {
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
+      }
+    },
+    {
       "id": "pb-decreto-49326-2026-icms-oncologicos-condicionantes-2027",
       "titulo": "PB — medicamentos oncológicos: ICMS usa as condicionantes federais de 31/12 na transição para 2027",
       "resumo": "A Paraíba internalizou o Convênio ICMS 132/2026 para os atos listados no Decreto nº 49.326/2026, entre eles os Convênios 162/1994 e 58/2020. A partir de 1º de janeiro de 2027, o benefício depende de a operação atender à condicionante federal correspondente em 31/12/2026.",
