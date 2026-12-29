@@ -6134,10 +6134,10 @@
     },
     {
       "id": "nt-calendario-simples-cte",
-      "titulo": "Adequações técnicas do Simples Nacional no CT-e",
-      "resumo": "Schema e regras em produção em 14/12, salvo prazos específicos.",
+      "titulo": "CT-e do Simples: regras de validação específicas em março",
+      "resumo": "Versão 1.02: homologação implantada; produção das regras de validação específicas do Simples em 01/03/2027. Não implica adiamento geral do schema.",
       "publicacao": "2026-12-01",
-      "vigencia": "2026-12-14",
+      "vigencia": "2027-03-01",
       "uf": [
         "Federal"
       ],
@@ -6152,11 +6152,15 @@
         "Med Fest"
       ],
       "tipo": "Cronograma técnico",
-      "norma": "NT CT-e 2026.005 v1.01; Ato Técnico Conjunto 13/2026",
-      "antes": "Schema previsto para 16/11.",
-      "depois": "Schema e regras em produção em 14/12, salvo prazos específicos.",
+      "norma": "NT CT-e 2026.005 v1.02; Ato Técnico Conjunto 13/2026",
+      "antes": "Versão 1.01: marco técnico de 14/12/2026, ressalvadas regras específicas.",
+      "depois": "Versão 1.02: homologação implantada; produção das regras de validação específicas do Simples em 01/03/2027. Não implica adiamento geral do schema.",
       "providencias": "Validar leitura de CT-e de transportadores optantes e integração fiscal.",
       "fontes": [
+        {
+          "titulo": "Portal CT-e — NT 2026.005 v1.02",
+          "url": "https://www.cte.fazenda.gov.br/PORTAL/exibirArquivo.aspx?conteudo=JOswKWsOtaE%3D"
+        },
         {
           "titulo": "Ato Técnico Conjunto 13/2026",
           "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
@@ -6166,14 +6170,14 @@
           "url": "https://www.nfe.fazenda.gov.br/portal/informe.aspx?AspxAutoDetectCookieSupport=1&Informe=nIXsNKJXnBY&ehCTG=false"
         }
       ],
-      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026. Atualização em 29/12/2026 pela v1.02.",
       "radares": [
         "Notas Técnicas e Calendário"
       ],
       "relevancia": {
-        "Oncoexo": "ALTO",
-        "LE Logística": "ALTO",
-        "Med Fest": "ALTO"
+        "Oncoexo": "MÉDIO",
+        "Med Fest": "MÉDIO",
+        "LE Logística": "MÉDIO"
       }
     },
     {
@@ -6222,8 +6226,8 @@
     },
     {
       "id": "nt-calendario-nfse-janeiro",
-      "titulo": "Novas hipóteses de obrigatoriedade de NFS-e",
-      "resumo": "Escalonamento de bens imateriais, serviços específicos, locações e condomínios.",
+      "titulo": "NFS-e: demais serviços da alínea h — marco de janeiro",
+      "resumo": "O marco de janeiro permanece para a alínea h do art. 1º, III, do Ato 4/2026, observadas as demais condições. Alíneas e a g e Simples fora do regime regular passam para março pelo Ato 27/2026.",
       "publicacao": "2026-11-13",
       "vigencia": "2027-01-01",
       "uf": [
@@ -6240,17 +6244,21 @@
         "Med Fest"
       ],
       "tipo": "Cronograma técnico",
-      "norma": "Ato Conjunto RFB/CGIBS 7/2026, alterando o 4/2026",
+      "norma": "Atos Conjuntos RFB/CGIBS 4, 7 e 27/2026",
       "antes": "Parte das hipóteses prevista para 01/12/2026.",
-      "depois": "Escalonamento de bens imateriais, serviços específicos, locações e condomínios.",
+      "depois": "O marco de janeiro permanece para a alínea h do art. 1º, III, do Ato 4/2026, observadas as demais condições. Alíneas e a g e Simples fora do regime regular passam para março pelo Ato 27/2026.",
       "providencias": "Mapear contratos e recebimento de NFS-e; avaliar enquadramento de cada serviço.",
       "fontes": [
+        {
+          "titulo": "DOU — Ato Conjunto RFB/CGIBS 27/2026",
+          "url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-27-de-22-de-dezembro-de-2026-752399106"
+        },
         {
           "titulo": "Cronograma oficial RFB/CGIBS",
           "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
         }
       ],
-      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026. Atualizado em 29/12/2026; não confundir emissão com recolhimento.",
       "radares": [
         "Notas Técnicas e Calendário"
       ],
@@ -6262,8 +6270,8 @@
     },
     {
       "id": "nt-calendario-nfse-marco",
-      "titulo": "Etapa de março para serviços específicos e demais hipóteses do Simples",
-      "resumo": "Novas hipóteses de NFS-e e demais documentos do Simples previstas no ato.",
+      "titulo": "NFS-e e demais DF-e: etapa de março, incluindo locações e Simples",
+      "resumo": "Em 01/03/2027: hipóteses das alíneas a a c e e a g do art. 1º, III, do Ato 4/2026, e documentos dos optantes do Simples fora do regime regular de IBS/CBS, conforme Atos 7 e 27/2026.",
       "publicacao": "2026-11-13",
       "vigencia": "2027-03-01",
       "uf": [
@@ -6280,17 +6288,21 @@
         "Med Fest"
       ],
       "tipo": "Cronograma técnico",
-      "norma": "Ato Conjunto RFB/CGIBS 7/2026",
+      "norma": "Atos Conjuntos RFB/CGIBS 4, 7 e 27/2026",
       "antes": "Cronograma anterior alterado.",
-      "depois": "Novas hipóteses de NFS-e e demais documentos do Simples previstas no ato.",
+      "depois": "Em 01/03/2027: hipóteses das alíneas a a c e e a g do art. 1º, III, do Ato 4/2026, e documentos dos optantes do Simples fora do regime regular de IBS/CBS, conforme Atos 7 e 27/2026.",
       "providencias": "Validar fornecedores e contratos enquadrados; distinguir as hipóteses legais.",
       "fontes": [
+        {
+          "titulo": "DOU — Ato Conjunto RFB/CGIBS 27/2026",
+          "url": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-27-de-22-de-dezembro-de-2026-752399106"
+        },
         {
           "titulo": "Cronograma oficial RFB/CGIBS",
           "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
         }
       ],
-      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026.",
+      "observacoes": "Data indicada é o marco técnico ou legal descrito; produção não significa obrigatoriedade universal. Relevâncias estimadas; verificar aplicabilidade e regras específicas. Base consultada em 02/12/2026. Atualizado em 29/12/2026.",
       "radares": [
         "Notas Técnicas e Calendário"
       ],
